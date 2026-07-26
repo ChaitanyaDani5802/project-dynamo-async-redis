@@ -1,0 +1,20 @@
+schema_version = "1.4"
+
+[task]
+name = "handshake/async-redis-race-condition"
+version = "1.0.0"
+description = "Fix non-deterministic race condition in FastAPI and Redis caching middleware"
+
+[metadata]
+category = "software-engineering"
+difficulty = "hard"
+
+[agent]
+timeout_sec = 600.0
+
+[verifier]
+timeout_sec = 120.0
+
+[environment]
+network_mode = "no-network"
+build_timeout_sec = 300.0
